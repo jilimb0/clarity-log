@@ -1,0 +1,9 @@
+{
+  "name": "ClarityLog",
+  "short_name": "ClarityLog",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "Local-first encrypted reality log and CBT boundary toolkit"
+}
